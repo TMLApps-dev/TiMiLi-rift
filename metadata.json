@@ -1,0 +1,8 @@
+{
+  "name": "TiMiLi Rift",
+  "description": "TiMiLi Rift — A fast-paced 2D elemental endless runner arcade game set in the magical Skylands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

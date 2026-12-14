@@ -1,0 +1,81 @@
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #0b1938;
+  color: #f8fafc;
+  font-family: "Avenir Next", "Segoe UI", "Trebuchet MS", system-ui, -apple-system, sans-serif;
+  touch-action: none;
+  overscroll-behavior: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(7, 15, 35, 0.85);
+}
+
+.game-panel {
+  background-color: rgba(11, 23, 52, 0.94);
+  border: 1.5px solid rgba(103, 232, 249, 0.28);
+  box-shadow: 0 22px 50px -12px rgba(4, 10, 28, 0.72);
+}
+
+.game-btn-primary {
+  background-color: #facc15;
+  color: #0f172a;
+  box-shadow: 0 4px 0 #b45309, 0 10px 24px rgba(250, 204, 21, 0.28);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.game-btn-primary:hover {
+  background-color: #fde047;
+}
+
+.game-btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #b45309, 0 6px 14px rgba(250, 204, 21, 0.2);
+}
+
+.game-btn-secondary {
+  background-color: rgba(23, 47, 94, 0.92);
+  color: #f8fafc;
+  border: 1.5px solid rgba(103, 232, 249, 0.32);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.game-btn-secondary:hover {
+  background-color: rgba(32, 65, 128, 0.96);
+}
+
+.game-btn-secondary:active {
+  transform: scale(0.97);
+}
+
+.modal-scroll {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  user-select: none;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>TiMiLi Rift</title>
+    <meta name="theme-color" content="#0B1938" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="TiMiLi" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <meta name="description" content="TiMiLi Rift — A fast-paced 2D elemental endless runner arcade game set in the magical Skylands." />
+    <meta property="og:title" content="TiMiLi Rift" />
+    <meta property="og:description" content="TiMiLi Rift — A fast-paced 2D elemental endless runner arcade game set in the magical Skylands." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      #boot-loader {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: #0b1938;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      #boot-loader-bar {
+        width: 140px;
+        height: 6px;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.2);
+        overflow: hidden;
+      }
+      #boot-loader-fill {
+        width: 45%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #38bdf8, #facc15);
+        animation: bootSlide 1.1s ease-in-out infinite alternate;
+      }
+      @keyframes bootSlide {
+        from { transform: translateX(-20%); }
+        to { transform: translateX(130%); }
+      }
+    </style>
+  </head>
+  <body data-state="title">
+    <div id="root">
+      <div id="boot-loader" role="status" aria-live="polite">
+        <div style="font-size: 22px; font-weight: 900; letter-spacing: 0.04em; color: #bae6fd;">TiMiLi Rift</div>
+        <div id="boot-loader-bar"><div id="boot-loader-fill"></div></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
